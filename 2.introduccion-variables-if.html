@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Pagina con JavaScript</h1>
+    <p><a href="index.html">Volver</a></p>
+    <script>
+        /*pide un nombre por pantalla*/
+        var nombre = prompt("Dime tu nombre")
+        alert("Bienvenido a mi página " + nombre)
+        let x=5;
+        let y=6
+        let z=x+y;
+        alert("z = " + z);
+        // + sirve para sumar pera también concatenar Strings
+        let edad = prompt("Dime tu edad");
+        let mensaje = "";
+        if (edad < 18) 
+            {mensaje = "No puedes accerder a esta página";}
+        else {mensaje = "Bienvenido a esta página";}
+        alert(mensaje);
+    </script>
+</body>
+</html>

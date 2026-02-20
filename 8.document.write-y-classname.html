@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .importante { 
+            background-color: red;
+            color: yellow;
+            font-size: 50px;
+        }
+    </style>
+    <script>
+        var edad = prompt("Dime tu edad");
+        if (edad<18){
+        document.write("<h1>Acceso no autorizado</h1>");
+        } else {
+            document.write("<h1>Bienvenidos a mi pagina</h1>");
+        }
+        function aplicaClase(){
+            document.getElementById("titulo").className = "importante"
+                    }
+    </script>
+</head>
+<body>
+    <h1 id="titulo" >Título inicial</h1>
+    <button onclick="aplicaClase()">Aplicar clase</button>
+    <p><a href="index.html">Volver</a></p>
+</body>
+</html>

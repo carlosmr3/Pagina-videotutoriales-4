@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="text/javascript">
+        function parImpar(num) {
+            if (num%2==0) {
+                return "Par";
+            } else {
+                return "Impar";
+            }
+        }
+        
+        function diceImpar() {
+            let numero3 = parseInt(prompt("Dime un numero"));
+            let resultado = parImpar(numero3);
+            alert("El número " + numero3+ " es " + resultado);            
+        }
+        
+        function sumaNumeros() {
+        let numero = prompt("Dime un numero");
+        if (numero%7==0) {
+            alert("Es múltiplo de 7");
+        } else {
+            alert("NO es múltiplo de 7");
+        }
+        let numero1 = parseInt(prompt("Dime un numero"));
+        let numero2 = parseInt(prompt("Dime otro numero"));
+        let suma = numero1+numero2; // SI NO PONEMOS EL PARSEINT no los suma, los concatena.
+        alert ("La suma de " + numero1 + " + " + numero2 + " es " + suma);  
+        }
+    </script>   
+    <button onclick="sumaNumeros()">Suma Números</button>
+    <button onclick="diceImpar()">PAR O IMPAR</button>
+    <p><a href="index.html">Volver</a></p>
+</body>
+</html>
